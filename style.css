@@ -1,0 +1,119 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+
+
+}
+.container{
+    width:100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#153677,#4e085f);
+    padding: 10px;
+    
+}
+.to-do {
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+
+}
+.to-do h2{
+    color:#4e085f;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.display{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 16px;
+    background:hsl(0, 5%, 75%);
+    color: #5f0838;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+ul li{
+    list-style: none;
+    font-size: 18px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+
+
+}
+ul li::before{
+    border-radius: 50%;
+    content:'';
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    background:grey;
+    top: 12px;
+    left: 8px;
+    border: 2px solid black;
+
+}
+ul li.checked{
+    text-decoration: line-through;
+    color:gray;
+}
+ul li.checked::before{
+    content: "✔";          /* Tick mark */
+    color: white;          /* Tick color */
+    font-size: 18px;       /* Adjust size */
+    background: rgb(145, 135, 135);     /* Circle background */
+    border: 2px solid black;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+    display: flex;         /* Flexbox to center tick */
+    align-items: center;
+    justify-content: center;
+
+
+
+}
+ul li span{
+    position:absolute;
+    right:0;
+    top: 5px;
+    width: 30px;
+    height: 30px;
+    font-size:22px;
+    color: #555;
+    text-align: center;
+    line-height: 30px;
+    box-shadow: #555;
+
+}
+ul li span:hover{
+    background: rgb(51, 48, 48);
+    color: #edeef0;
+ 
+}
